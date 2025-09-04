@@ -3,6 +3,7 @@
 A desktop application for structural engineers and students to easily calculate and visualize Shear Force Diagrams (SFD) and Bending Moment Diagrams (BMD) for simply supported beams.
 
 [![Demo Video](https://img.youtube.com/vi/LoqDQa-o-UA/0.jpg)](https://www.youtube.com/watch?v=LoqDQa-o-UA)
+
 *Click the image above to watch the demo video*
 
 ## Features
